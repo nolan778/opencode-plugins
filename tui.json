@@ -1,0 +1,6 @@
+{
+  "plugin": [
+    "./reject-with-feedback.js",
+    "./steer-subagents.js"
+  ]
+}
